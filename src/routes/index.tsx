@@ -379,7 +379,7 @@ function Index() {
       {/* Témoignages */}
       <section id="temoignages" className="bg-ink py-28 text-pure">
         <div className="mx-auto max-w-6xl px-6">
-          <Label n="08" t="Témoignages clients" />
+          <Label n="07" t="Témoignages clients" />
           <div className="grid gap-px bg-gold/25 md:grid-cols-3">
             {[
               [
@@ -432,7 +432,7 @@ function Index() {
       <section id="vision" className="bg-ink py-32 text-center">
         <div className="mx-auto max-w-3xl px-6">
           <div className="flex justify-center">
-            <Label n="07" t="Ma vision" />
+            <Label n="08" t="Ma vision" />
           </div>
           <p className="font-display text-2xl font-medium leading-snug text-pure md:text-3xl">
             Chaque personne possède un potentiel qui ne demande qu’à être développé. Mais il faut
@@ -447,7 +447,7 @@ function Index() {
       <section id="contact" className="border-t border-gold/30 bg-ink py-28">
         <div className="mx-auto grid max-w-6xl gap-16 px-6 md:grid-cols-2">
           <div>
-            <Label n="08" t="Contact" />
+            <Label n="09" t="Contact" />
             <h2 className="font-display text-4xl font-semibold tracking-tight text-pure">
               Parlons de votre projet.
             </h2>

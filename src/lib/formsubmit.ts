@@ -43,7 +43,8 @@ export async function forwardContactEmail(input: unknown) {
       email: data.email,
       "Téléphone / WhatsApp": data.phone || "Non renseigné",
       "Type de demande": labels[data.request_type],
-      "Niveau de satisfaction": satisfactionMap[data.satisfaction ?? 5],
+      "Niveau de satisfaction":
+        satisfactionMap[(data.satisfaction ?? 5) as keyof typeof satisfactionMap],
       message: data.message,
       _subject: `Nouvelle demande — ${labels[data.request_type]} — Mindset & Leadership`,
       _template: "table",
