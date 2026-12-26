@@ -161,7 +161,47 @@
   letter-spacing: 0;
 }
 
+.portfolio :is(a, button, input, textarea):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
+
+.portfolio-skip {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 50;
+  transform: translateY(-160%);
+  background: var(--cream);
+  color: var(--ink);
+  padding: 0.75rem 1rem;
+}
+
+.portfolio-skip:focus {
+  transform: translateY(0);
+}
+
+.portfolio-cover {
+  background-image: radial-gradient(ellipse at 80% 40%, color-mix(in oklch, var(--gold) 7%, transparent), transparent 60%);
+}
+
+.portfolio-portrait::before {
+  content: "";
+  position: absolute;
+  width: 3rem;
+  height: 3rem;
+  top: -1px;
+  left: -1px;
+  border-top: 1px solid var(--gold);
+  border-left: 1px solid var(--gold);
+  pointer-events: none;
+}
+
 .portfolio section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.portfolio #contenu {
   scroll-margin-top: 5.5rem;
 }
 
